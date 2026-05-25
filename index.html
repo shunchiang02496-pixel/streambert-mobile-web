@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Streambert mobile feasibility page: a legal public web summary for a desktop streaming project review."
+    />
+    <title>Streambert Mobile Web</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Streambert Mobile Web">
+        <img src="./assets/logo.svg" alt="" />
+        <span>Streambert Mobile Web</span>
+      </a>
+      <nav aria-label="Page sections">
+        <a href="#scope">边界</a>
+        <a href="#mobile">手机端</a>
+        <a href="#next">下一步</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">桌面项目评估页</p>
+          <h1>Streambert 不能直接变成手机 App，但可以拆成合规移动版本。</h1>
+          <p>
+            这个页面用于公开展示项目判断：原项目是 Electron 桌面应用，核心播放、下载和拦截能力依赖桌面环境。公开网页版本只保留项目说明、移动端路线和合规功能边界。
+          </p>
+          <div class="hero-actions">
+            <a class="primary" href="#mobile">看手机端方案</a>
+            <a class="secondary" href="https://github.com/truelockmc/streambert" target="_blank" rel="noreferrer">原始仓库</a>
+          </div>
+        </div>
+        <div class="product-shot" aria-label="Streambert desktop screenshots">
+          <img class="shot shot-main" src="./assets/trending.png" alt="Streambert trending screen" />
+          <img class="shot shot-float" src="./assets/movie.png" alt="Streambert movie screen" />
+        </div>
+      </section>
+
+      <section id="scope" class="band">
+        <div class="section-head">
+          <p class="eyebrow">公开网页边界</p>
+          <h2>这个版本不会接入第三方片源播放或下载。</h2>
+        </div>
+        <div class="grid three">
+          <article class="card">
+            <span class="metric">01</span>
+            <h3>保留展示</h3>
+            <p>展示项目定位、桌面截图、移动端拆分建议，以及后续可做的合法功能。</p>
+          </article>
+          <article class="card">
+            <span class="metric">02</span>
+            <h3>去掉高风险能力</h3>
+            <p>不公开部署自动找资源、嵌入第三方播放器、抓取 m3u8、下载影视文件等功能。</p>
+          </article>
+          <article class="card">
+            <span class="metric">03</span>
+            <h3>可继续扩展</h3>
+            <p>可以继续做 TMDB 资料检索、收藏、观看记录、个人片单和合法服务跳转。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="mobile" class="split">
+        <div>
+          <p class="eyebrow">手机端判断</p>
+          <h2>不要硬搬 Electron，应该拆成两条线。</h2>
+          <div class="checklist">
+            <div>
+              <strong>可公开上线</strong>
+              <p>做影视资料、片单、收藏、进度管理、合法平台入口。适合 Web、PWA、Expo。</p>
+            </div>
+            <div>
+              <strong>只适合私用研究</strong>
+              <p>Android WebView 可以研究播放兼容性，但稳定性、合规和审核风险都很高。</p>
+            </div>
+            <div>
+              <strong>不建议做 iOS 复刻</strong>
+              <p>iOS 对嵌入播放、后台下载、跨站内容和审核都很严格，不适合照搬原逻辑。</p>
+            </div>
+          </div>
+        </div>
+        <img class="panel-image" src="./assets/series.png" alt="Streambert series screen" />
+      </section>
+
+      <section id="next" class="band final">
+        <div class="section-head">
+          <p class="eyebrow">下一步</p>
+          <h2>如果要继续开发，先决定产品边界。</h2>
+        </div>
+        <div class="grid two">
+          <article class="card accent">
+            <h3>合规移动版</h3>
+            <p>优先做 TMDB 搜索、收藏、片单、观看记录、合法播放平台跳转。这个方向可以正式发布。</p>
+          </article>
+          <article class="card">
+            <h3>Android 私用版</h3>
+            <p>只作为本地研究，不做公开分发。需要单独重写播放、存储和权限处理。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Streambert Mobile Web</span>
+      <span>Public-safe project page. No streaming sources included.</span>
+    </footer>
+  </body>
+</html>
